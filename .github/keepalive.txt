@@ -1,4 +1,4 @@
-Dernier maintien : 2026-10
+Dernier maintien : 2026-11
 Rôle : empêcher GitHub de désactiver les workflows planifiés du dépôt
         (règle des 60 jours sans activité). Fichier mis à jour
         automatiquement par .github/workflows/keepalive.yml.
